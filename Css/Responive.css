@@ -1,0 +1,253 @@
+
+@media only screen and (max-width:1647px) {
+    .nav-list{
+        flex-direction: column;
+        width: auto;
+        margin-top: 50%;
+        
+    }
+    .nav-bar{
+        flex-direction: column;
+        transition: all 0.7s ease-out;
+        height: 777px;
+    }
+    .rightNav{
+        text-align: center;
+        margin-bottom: 100%;
+    }  
+     #search{
+        width: 50%;
+     }
+     .hamburger{
+        display: block;
+     }
+     .h-nav-resp{
+        height: 72px;
+     }
+     .v-class-resp{
+        opacity: 0;
+     }
+     .background{
+        width: 100%;
+
+     }
+    .green{
+        width: 200%;
+     }
+     .blue{
+        width: 678px;
+     }
+     /* .grey{
+        width: 840px;
+        
+     } */
+     .nav-list{
+        flex-direction: column;
+        width: auto;
+        margin-top: 1%;
+        margin-bottom: 1%;
+     }
+
+     .logo img{
+     width: 135%;
+     height: 135%;
+     }
+   
+   
+   
+
+
+
+
+
+
+   
+ @media only screen and (max-width: 1647px) {
+    /* Adjustments for screens up to 1647px width */
+
+    /* Example of modifying section styles */
+    .section {
+        padding: 20px; /* Adjust padding as needed */
+    }
+
+    .text-big {
+        font-size: 28px; /* Adjust font size as needed */
+    }
+
+    .text-small {
+        font-size: 20px; /* Adjust font size as needed */
+    }
+
+    .btn {
+        padding: 8px 16px; /* Adjust button padding as needed */
+        font-size: 14px; /* Adjust font size as needed */
+    }
+
+    /* Additional adjustments for responsiveness */
+    @media only screen and (max-width: 1000px) {
+        /* Adjustments for screens up to 1000px width */
+
+        .section {
+            padding: 15px; /* Example padding adjustment */
+        }
+
+        .text-big {
+            font-size: 24px; /* Example font-size adjustment */
+        }
+
+        .text-small {
+            font-size: 12px; /* Example font-size adjustment */
+        }
+
+        .btn {
+            padding: 6px 12px; /* Example button padding adjustment */
+            font-size: 12px; /* Example font-size adjustment */
+        }
+        
+    }
+
+    @media only screen and (max-width: 768px) {
+        /* Adjustments for screens up to 768px width */
+
+        .section {
+            padding: 10px; /* Example padding adjustment */
+        }
+
+        .text-big {
+            font-size: 20px; /* Example font-size adjustment */
+        }
+
+        .text-small {
+            font-size: 11px; /* Example font-size adjustment */
+        }
+
+        .btn {
+            padding: 5px 10px; /* Example button padding adjustment */
+            font-size: 11px; /* Example font-size adjustment */
+        }
+    }
+
+    /* Add more media queries as needed for smaller screens */
+}
+
+.section-bottom{
+    margin-top: 20%;
+}
+
+.section-left{
+    margin-top: 20%;
+}
+
+.section-right{
+    margin-top: 20%;
+}
+
+
+/* .container{
+    display: flex;
+    justify-content: center;
+   
+} */
+
+
+/* Update existing styles */
+/* 
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center; /* Center vertically */
+    /* flex-direction: column; /* Align items vertically */
+   
+/* Adjustments for individual sections */
+/* .section {
+    width: 80%; /* Adjust as needed */
+
+
+/* .section-left, .section-right, .section-bottom {
+    width: 100%; /* Adjust as needed */
+/* } */ 
+
+/* Update existing styles */
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center; /* Center vertically */
+    flex-direction: column; /* Align items vertically */
+    margin: 0 auto; /* Center horizontally */
+    max-width: 1200px; /* Adjust as needed */
+    height: 100vh; /* Adjust as needed */
+    margin-left: 45%;
+    margin-top: 16%;
+
+}
+
+/* Adjustments for individual sections */
+.jump {
+    width: 80%; /* Adjust as needed */
+    display: flex;
+    justify-content: space-between; /* Adjust as needed */
+    align-items: center; /* Align items vertically */
+    margin-bottom: 90px; /* Adjust as needed */
+    margin: auto;
+    margin-left: 40%;
+}
+
+.section-left, .section-right, .section-bottom {
+    width: 150%; /* Adjust as needed */
+    margin-top: 10%;
+}
+.section-bottom{
+    margin-bottom: 10%;
+}
+
+
+.section .text-container {
+    flex: 1; /* Grow to take remaining space */
+    padding: 0 20px; /* Adjust as needed */
+}
+
+.section .image-container {
+    flex: 1; /* Grow to take remaining space */
+    padding: 0 20px; /* Adjust as needed */
+    display: flex;
+    justify-content: center; /* Center image horizontally */
+}
+
+.section .image-container img {
+    max-width: 100%; /* Ensure image doesn't exceed container width */
+    height: auto; /* Maintain aspect ratio */
+    display: block; /* Remove extra spacing below image */
+}
+
+
+
+}
+
+
+
+
+
+
+
+@media screen and (max-width: 1000px) {
+    .img-set {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .img-set {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .img-set {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+  
